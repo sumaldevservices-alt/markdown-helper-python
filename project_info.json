@@ -1,0 +1,11 @@
+{
+  "name": "markdown-helper-python",
+  "description": "A Python tool to help developers work with Markdown files",
+  "features": [
+    "table-generation",
+    "code-formatting",
+    "cli-tool"
+  ],
+  "virality_reason": "Solves common markdown formatting pain point",
+  "python_version": "3.8+"
+}
